@@ -13,7 +13,7 @@ public class Calculator{
     System.out.println("pass");
   }
    public static void testSub(){
-    assert sub(10,5)==5 : "fail";
+    assert sub(11,5)==6 : "fail";
     System.out.println("pass");
   }
    public static void testMul(){

@@ -15,7 +15,7 @@ pipeline{
     stage('test'){
       steps{
         echo 'testing the application'
-        bat 'java -em Calculator'
+        bat 'java -ea Calculator'
       }
     }
     stage('run'){

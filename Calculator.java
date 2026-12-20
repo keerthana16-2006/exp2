@@ -10,7 +10,7 @@ public class Calculator{
   }
   public static void testAdd(){
     assert add(20,20)==40 : "fail";
-    System.out.println("pass");
+    System.out.println("pass"); 
   }
    public static void testSub(){
     assert sub(11,5)==6 : "fail";
